@@ -1,9 +1,3 @@
-# UG_Group_Backend
-
-Update Code Checklist:
-1. Do something about /common/dtos/FieldRequest.java
-
-Deployment Checklist:
-1. Disable swagger-ui and related libraries.
-2. Disable SQL query log.
-3. Simplify service handlers, and remove all nested loops if possibles.
+This is not actual server code we build but, a sample code of actual
+server code of Umed Group Inventory.
+I have removed few sensitive information.
